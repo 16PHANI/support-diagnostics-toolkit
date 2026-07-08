@@ -6,6 +6,7 @@
 ![Coverage](https://img.shields.io/badge/coverage-100%25-brightgreen)
 ![mypy](https://img.shields.io/badge/mypy-strict-blue)
 ![ruff](https://img.shields.io/badge/ruff-clean-blue)
+![License](https://img.shields.io/badge/license-MIT-blue.svg)
 
 **Author:** Boyinapalli Phani Shankar
 **GitHub:** https://github.com/16PHANI/support-diagnostics-toolkit
@@ -249,3 +250,7 @@ Written down on purpose, not glossed over:
 | Linting | ruff |
 | CI | GitHub Actions (lint → type-check → test, coverage-gated) |
 | Packaging | `pyproject.toml`, editable install, `support-diagnose` console-script entry point |
+
+## License
+
+MIT, see [LICENSE](LICENSE).
