@@ -1,0 +1,10 @@
+{
+  "case_id": "CASE-1002",
+  "summary": "Partner integration reports 401s since this morning's config change",
+  "url": "https://example.com",
+  "expected_status": 200,
+  "headers": {"Authorization": ""},
+  "check_latency": false,
+  "affected_customers": 14,
+  "resolution": ""
+}

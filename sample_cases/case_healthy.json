@@ -1,0 +1,10 @@
+{
+  "case_id": "CASE-1001",
+  "summary": "Routine health check against the public status endpoint",
+  "hostname": "example.com",
+  "url": "https://example.com",
+  "expected_status": 200,
+  "check_latency": true,
+  "max_latency_ms": 3000,
+  "affected_customers": 1
+}

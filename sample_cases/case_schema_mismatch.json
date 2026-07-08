@@ -1,0 +1,9 @@
+{
+  "case_id": "CASE-1003",
+  "summary": "Downstream billing system says our webhook payload is missing fields",
+  "url": "https://example.com",
+  "expected_status": 200,
+  "required_keys": ["invoice_id", "amount_due", "currency"],
+  "check_latency": false,
+  "affected_customers": 3
+}
