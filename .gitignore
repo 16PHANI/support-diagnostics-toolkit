@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+.coverage
+bug_report.md
+kb/knowledge_base.json

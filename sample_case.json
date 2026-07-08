@@ -1,0 +1,12 @@
+{
+  "case_id": "CASE-1042",
+  "summary": "Customer reports intermittent 500 errors when calling /v1/orders during checkout integration.",
+  "hostname": "example.com",
+  "url": "https://example.com",
+  "expected_status": 200,
+  "headers": {
+    "Authorization": "Bearer demo-token"
+  },
+  "check_latency": true,
+  "max_latency_ms": 2000
+}
